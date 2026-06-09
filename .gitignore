@@ -1,0 +1,32 @@
+# Maven
+target/
+*.jar
+*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.settings/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+job/
+temp/
+*.tmp
+
+# 配置文件（避免泄露数据库密码等敏感信息）
+# 如果你的配置里有密码，把 dev/prod 配置文件加进来
+# application-dev.yml
+# application-prod.yml
